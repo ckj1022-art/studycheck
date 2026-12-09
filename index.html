@@ -644,7 +644,14 @@ function openQuoteBook(){
 /* ===================== ☁️ 雲端同步＋家長查看（Firebase Firestore，自訂帳號密碼） ===================== */
 // ★ 部署前：把 Firebase 專案設定貼在這裡（Firebase 主控台 → 專案設定 → 一般 → 你的應用程式 → SDK 設定和配置 → Config）
 //   例：const FIREBASE_CONFIG = { apiKey:"...", authDomain:"xxx.firebaseapp.com", projectId:"xxx", storageBucket:"...", messagingSenderId:"...", appId:"..." };
-const FIREBASE_CONFIG = null;
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyDjJhifHo8LjV7kXUM7FMZHREIyAT-H40M",
+  authDomain: "study-dots.firebaseapp.com",
+  projectId: "study-dots",
+  storageBucket: "study-dots.firebasestorage.app",
+  messagingSenderId: "998477675753",
+  appId: "1:998477675753:web:8a378f5dac3be1a719c478"
+};
 const CLOUD_KEY = 'jh-study-cloud-v2';
 const FB_SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
 let cloud = (()=>{ try{ return JSON.parse(localStorage.getItem(CLOUD_KEY))||{}; }catch(e){ return {}; } })();
